@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repoforge"
+version = "1.0.0"
+description = "Create polished local and GitHub repositories"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+repo-forge = "repoforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
